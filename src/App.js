@@ -1,32 +1,29 @@
 import logo from './logo.svg';
 import './App.css';
-import TestComponent from "./components/TestComponent";
+import {useState} from "react";
 
 const Comp = () => {
-  return <p>This is a comp component</p>
+
+
+  return <p>Hi it is faithyun</p>
 }
 
 function App() {
-  return (
-    <div className="App" id='root'>
-            <TestComponent />
+    const [count, setCount] = useState(0);
+    return (
 
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <Comp />
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+        <div className="App" id='root'>
+
+
+          <header className="App-header">
+            <button
+            onClick={() => setCount(count + 1)}>
+                Clicks:{count}
+            </button>
+            <Comp />
+
+          </header>
+        </div>
   );
 }
 
